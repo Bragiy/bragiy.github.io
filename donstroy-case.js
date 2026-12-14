@@ -4,7 +4,7 @@
 const viewer = document.querySelector('.image-viewer');
 const fullImage = viewer.querySelector('img');
 
-for (const image of document.querySelectorAll('.don-photo img')) {
+for (const image of document.querySelectorAll('main img')) {
   const trigger = document.createElement('button');
   trigger.type = 'button';
   trigger.className = 'zoom-trigger';
