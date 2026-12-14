@@ -23,6 +23,8 @@
 .story-chapter + .story-chapter { margin-top:clamp(40px,7vw,100px); }
 .story-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(8px,2vw,24px); margin-bottom:clamp(8px,2vw,24px); }
 @media (max-width:660px) { .story-summary > div { grid-template-columns:1fr; } }
+.story-player { position:relative; width:100%; aspect-ratio:100 / 57.12; overflow:hidden; border-radius:16px; }
+.story-player iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
 </style>
 </head>
 <body>
@@ -79,10 +81,9 @@
 </section>
 <section class="story-chapter">
   <div class="story-copy"><h2>Брелок крупным планом</h2></div>
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/donstroy-preview/keychain-swing.webp">
-    <img src="assets/donstroy-preview/keychain-still.webp" width="1377" height="787" loading="lazy" decoding="async" alt="Брелок с паракордом крупным планом">
-  </picture>
+  <div class="story-player">
+    <iframe src="https://kinescope.io/embed/awDf726YEwnZgYuiADirDA" title="Анимация брелока Донстрой" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write; screen-wake-lock" allowfullscreen></iframe>
+  </div>
 </section>
 </main>
 <footer class="portfolio-end">
