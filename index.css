@@ -100,7 +100,7 @@ body.has-pointer-gradient::before{content:"";position:fixed;inset:0;z-index:-1;p
 main,footer{width:min(1200px,calc(100% - 40px));margin-inline:auto}
 a{color:inherit;text-underline-offset:4px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
-h1{font-size:clamp(32px,6.8vw,96px);line-height:1.08;letter-spacing:-.065em;margin:0}
+h1{font-size:clamp(32px,6.8vw,96px);line-height:1.08;letter-spacing:normal;margin:0}
 .intro{padding:clamp(42px,8vw,110px) 0 38px}
 .intro p{font-size:clamp(16px,2.1vw,23px);margin:16px 0 0}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;scroll-margin-top:80px}
@@ -110,10 +110,10 @@ h1{font-size:clamp(32px,6.8vw,96px);line-height:1.08;letter-spacing:-.065em;marg
 .card:hover,.card:focus-visible{box-shadow:0 10px 26px #07030b60}
 .proxima{grid-column:span 4}
 .tag{font-size:14px;font-weight:600}
-h2{font-size:clamp(21px,2.4vw,32px);letter-spacing:-.045em;line-height:1.14;margin:0;overflow-wrap:anywhere}
+h2{font-size:clamp(21px,2.4vw,32px);letter-spacing:normal;line-height:1.14;margin:0;overflow-wrap:anywhere}
 .caption{margin:5px 0 0}
 .art{display:grid;place-items:center;flex:1;min-height:150px}
-.word{font-weight:850;font-size:clamp(24px,3.4vw,49px);letter-spacing:-.075em;line-height:1;transform:rotate(-8deg);opacity:.84}
+.word{font-weight:850;font-size:clamp(24px,3.4vw,49px);letter-spacing:normal;line-height:1;transform:rotate(-8deg);opacity:.84}
 .proxima .word{transform:none;font-size:clamp(45px,9vw,120px)}
 .sibur .word{font-size:clamp(28px,4vw,56px)}
 .scene{perspective:540px;width:155px;height:112px;display:grid;place-items:center}
