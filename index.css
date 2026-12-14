@@ -212,3 +212,31 @@ body,[data-theme="light"] body{background:var(--page);color:var(--ink)}
 .site-nav>a:hover,.site-nav a[aria-current],.site-nav details[open] summary,.nav-panel a:hover,.theme-toggle:hover{background:var(--control-hover)}
 .theme-toggle{border-color:var(--rim)}
 a:focus-visible,.site-nav :focus-visible{outline-color:var(--ink)}
+
+
+/* Homepage entrance and cover motion */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes homepage-enter {
+    from { opacity: 0; translate: 0 16px; }
+    to { opacity: 1; translate: 0 0; }
+  }
+
+  .intro h1,
+  .intro p,
+  #work > .card {
+    animation: homepage-enter 620ms cubic-bezier(.2,.7,.25,1) var(--entrance-delay, 0ms) both;
+  }
+
+  .intro p { --entrance-delay: 80ms; }
+  #work > .card:nth-child(1) { --entrance-delay: 140ms; }
+  #work > .card:nth-child(2) { --entrance-delay: 200ms; }
+  #work > .card:nth-child(3) { --entrance-delay: 260ms; }
+  #work > .card:nth-child(4) { --entrance-delay: 320ms; }
+  #work > .card:nth-child(5) { --entrance-delay: 380ms; }
+  #work > .card:focus-visible { animation: none; }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #work .art img { transition: scale 420ms cubic-bezier(.2,.7,.25,1); }
+  #work .card:is(:hover, :focus-visible) .art img { scale: 1.035; }
+}
