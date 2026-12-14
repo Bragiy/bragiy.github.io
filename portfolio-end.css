@@ -1,0 +1,12 @@
+.portfolio-end,#cookies-panel{--surface:#222;color:#fafafa;font:500 13px/1.55 Unbounded,Arial,sans-serif}
+[data-theme="light"] :is(.portfolio-end,#cookies-panel){--surface:#fff;color:#222}
+footer.portfolio-end{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;width:94%;margin:auto;gap:8px;padding:32px 0 52px}
+.portfolio-end a,#cookies-panel button,#cookies-open{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:44px;background:var(--surface);color:inherit;border:1px solid #8885;border-radius:30px;font:inherit;cursor:pointer;padding:0 15px;text-decoration:none}
+.portfolio-end a{width:44px;padding:0}
+#cookies-open{font-size:11px}
+#cookies-panel{position:fixed;z-index:10000;bottom:max(14px,env(safe-area-inset-bottom));right:14px;box-sizing:border-box;width:min(420px,100% - 28px);max-height:85dvh;overflow:auto;background:var(--surface);padding:20px;border:1px solid #8885;border-radius:22px;box-shadow:0 8px 40px #0003}
+#cookies-panel p{font:15px/1.45 Arial,sans-serif;color:inherit;margin:10px 0 16px}
+#cookies-panel button{font-size:clamp(10px,3vw,12px);padding:0 8px;width:48%}
+#cookies-panel button:last-child{float:right}
+.portfolio-end a:hover,#cookies-open:hover,#cookies-panel button:hover{border-color:currentColor}
+#cookies-panel[hidden],#cookies-open[hidden]{display:none}
