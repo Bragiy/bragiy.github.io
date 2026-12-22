@@ -38,7 +38,7 @@ themeButton.addEventListener('click', () => {
   const nextTheme = themeRoot.dataset.theme === 'light' ? 'dark' : 'light';
   window.portfolioTheme = nextTheme;
   try { localStorage.setItem('portfolio-theme', nextTheme); } catch {}
-  applyTheme(nextTheme);
+  window.revealTheme(themeButton, () => applyTheme(nextTheme));
 });
 document.documentElement.addEventListener('pointerleave', () => document.body.classList.remove('has-pointer-gradient'));
 
@@ -76,4 +76,24 @@ document.addEventListener('click', event => {
   if (!event.target.closest('.site-nav details')) closeMenus();
 });
 
+})();
+
+(()=>{
+  const enabled=matchMedia('(hover:hover) and (pointer:fine) and (min-width:721px) and (prefers-reduced-motion:no-preference)');
+  for(const card of document.querySelectorAll('#work > .card')){
+    card.addEventListener('pointermove',event=>{
+      if(!enabled.matches || event.pointerType==='touch') return;
+      const rect=card.getBoundingClientRect();
+      const pull=t=>((t-.5)*8).toFixed(2)+'px';
+      card.style.setProperty('--pull-x',pull((event.clientX-rect.left)/rect.width));
+      card.style.setProperty('--pull-y',pull((event.clientY-rect.top)/rect.height));
+    });
+    const reset=()=>{
+      card.style.removeProperty('--pull-x');
+      card.style.removeProperty('--pull-y');
+    };
+    card.addEventListener('pointerleave',reset);
+    card.addEventListener('pointercancel',reset);
+    enabled.addEventListener('change',reset);
+  }
 })();

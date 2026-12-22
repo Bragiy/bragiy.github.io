@@ -9,18 +9,25 @@
 <link rel="stylesheet" href="portfolio-end.css">
 </head>
 <body>
+<link rel="stylesheet" href="motion.css?v=17">
+<script defer src="gsap.js?v=17"></script>
+<script defer src="ScrollTrigger.js?v=17"></script>
+<script defer src="lenis.js?v=17"></script>
+<script defer src="motion.js?v=17"></script>
+<script defer src="spring-menu.js?v=17"></script>
+<script defer src="weight-wave.js?v=17"></script>
 <script defer src="privacy.js"></script>
 <nav class="site-nav" aria-label="Основная навигация">
-  <a href="index.html">Главная</a>
-  <a href="index.html#about">О себе</a>
-  <details><summary>Кейсы</summary><ul class="nav-panel">
-    <li><a href="proxima-case.html">Proxima</a></li>
-    <li><a href="donstroy-case.html">Донстрой</a></li>
-    <li><a href="yandex-go-case.html">Яндекс Go</a></li>
-    <li><a href="gazprombank-case.html" aria-current="page">Газпромбанк</a></li>
-    <li><a href="sibur-case.html">СИБУР</a></li>
+  <a href="index.html?v=17">Главная</a>
+  <a href="index.html?v=17#about">О себе</a>
+  <details class="cases-menu spring-menu"><summary>Кейсы</summary><ul class="nav-panel">
+    <li><a href="proxima-case.html?v=17">Proxima</a></li>
+    <li><a href="donstroy-case.html?v=17">Донстрой</a></li>
+    <li><a href="yandex-go-case.html?v=17">Яндекс Go</a></li>
+    <li><a href="gazprombank-case.html?v=17" aria-current="page">Газпромбанк</a></li>
+    <li><a href="sibur-case.html?v=17">СИБУР</a></li>
   </ul></details>
-  <details><summary>Контакты</summary><ul class="nav-panel">
+  <details class="contacts-menu spring-menu"><summary>Контакты</summary><ul class="nav-panel">
     <li><a href="https://t.me/Bragiy">Telegram</a></li>
     <li><a href="assets/personal-cv.pdf" target="_blank" rel="noopener">Personal CV</a></li>
     <li><a href="https://hh.ru/resume/839290b7ff0dfd009b0039ed1f32774e496836" target="_blank" rel="noopener">HH CV</a></li>
@@ -59,5 +66,5 @@
     <div class="viewer-frame"><img alt=""></div>
   </div>
 </dialog>
-<script src="gazprombank-case.js" defer></script>
+<script src="case-ui.js?v=17" defer></script>
 </body></html>

@@ -181,10 +181,6 @@ body.has-pointer-gradient::before{background:radial-gradient(circle 75px at var(
 .sibur-cover img{display:block;width:100%;height:auto;border-radius:15px}
 .proxima-cover{display:block;flex:none;min-height:0;margin:14px 0;border-radius:15px;overflow:hidden;background:#0a1c32}
 .proxima-cover img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain}
-@media (any-hover: hover) and (prefers-reduced-motion: no-preference) {
-  .card .art { transition: transform .3s ease; }
-  .card:hover .art { transform: perspective(850px) rotateX(5deg) translateY(-4px); }
-}
 
 :root{
   --page:#191919;--ink:#f5f5f5;--muted:#c5c5c5;
@@ -236,7 +232,14 @@ a:focus-visible,.site-nav :focus-visible{outline-color:var(--ink)}
   #work > .card:focus-visible { animation: none; }
 }
 
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  #work .art img { transition: scale 420ms cubic-bezier(.2,.7,.25,1); }
-  #work .card:is(:hover, :focus-visible) .art img { scale: 1.035; }
+
+@media (hover:hover) and (pointer:fine) and (min-width:721px) and (prefers-reduced-motion:no-preference) {
+  #work > .card {
+    transition:scale .48s cubic-bezier(.25,.65,.25,1),translate .54s cubic-bezier(.2,.7,.25,1);
+    translate:var(--pull-x,0px) var(--pull-y,0px);
+  }
+  #work > .card:hover {
+    scale:1.025;
+    z-index:1;
+  }
 }
