@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded',()=>{
      }
    }
    const listeners=new AbortController();
-   for(const link of document.querySelectorAll('.portfolio-end a')){
+   for(const link of document.querySelectorAll('.portfolio-end :is(a, #cookies-open)')){
      const offset={x:0,y:0};
      const move=()=>{link.style.translate=offset.x+'px '+offset.y+'px'};
      const x=gsap.quickTo(offset,'x',{duration:.54,ease:'power3.out',onUpdate:move});
@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    return ()=>{
      listeners.abort();
      gsap.ticker.remove(tick);
-     document.querySelectorAll('.portfolio-end a').forEach(link=>link.style.removeProperty('translate'));
+     document.querySelectorAll('.portfolio-end :is(a, #cookies-open)').forEach(link=>link.style.removeProperty('translate'));
      smooth?.destroy();
    };
  });
