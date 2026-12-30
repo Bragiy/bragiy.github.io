@@ -3,8 +3,9 @@
   const panel = document.querySelector('#cookies-panel');
   const open = document.querySelector('#cookies-open');
   let active = false;
+  let reopened = false;
   function start() {
-    if (active) return;
+    if (active || location.hostname !== 'bragiy.ru') return;
     active = true;
 
     (function(m,e,t,r,i,k,a){
@@ -27,6 +28,7 @@
   }
   open.hidden = false;
   open.onclick = () => {
+    reopened = true;
     panel.hidden = false;
     panel.querySelector('button').focus();
   };
@@ -34,7 +36,7 @@
     button.onclick = () => {
       try { localStorage.setItem(key, button.value); } catch {}
       apply(button.value);
-      if (document.activeElement === button) open.focus({preventScroll:true});
+      if (reopened) open.focus({preventScroll:true});
     };
   });
   function sync() {

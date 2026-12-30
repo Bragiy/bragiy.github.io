@@ -1,60 +1,61 @@
 <!doctype html>
 <html lang="ru">
 <meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
+<style>html{background:#000;color-scheme:dark}html[data-theme=light]{background:#fff;color-scheme:light}</style>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')==='light'?'light':'dark'}catch{}</script>
+<link rel="expect" href="#covers-ready" blocking="render"><style>@view-transition{navigation:auto}</style><script src="covers.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<title>Валерий Макаров — портфолио</title>
-<link rel="stylesheet" href="index.css?v=17">
+
+<title>Валерий Макаров — портфолио</title><meta name="description" content="Графический дизайнер с опытом более 5 лет. Создаю айдентику, упаковку и мерч."><link rel="canonical" href="https://bragiy.ru/"><link rel="icon" href="mark.svg"><meta property="og:title" content="Валерий Макаров · BRAGIY"><meta property="og:description" content="Графический дизайнер с опытом более 5 лет. Создаю айдентику, упаковку и мерч."><meta property="og:image" content="https://bragiy.ru/assets/og-index.jpg"><meta property="og:url" content="https://bragiy.ru/"><meta property="og:type" content="website">
+<link rel="stylesheet" href="index.css?v=31">
 <link rel="stylesheet" href="portfolio-end.css">
+<link rel="stylesheet" href="motion.css?v=28"><link rel="stylesheet" href="studio.css?v=27">
 <body>
-<link rel="stylesheet" href="motion.css?v=18">
-<script defer src="gsap.js?v=17"></script>
+
+<script defer src="studio.js?v=26"></script><script defer src="gsap.js?v=17"></script>
 <script defer src="ScrollTrigger.js?v=17"></script>
 <script defer src="lenis.js?v=17"></script>
-<script defer src="motion.js?v=18"></script>
+<script defer src="motion.js?v=27"></script>
 <script defer src="spring-menu.js?v=17"></script>
-<script defer src="weight-wave.js?v=17"></script>
-<script defer src="privacy.js"></script>
+<script defer src="weight-wave.js?v=27"></script>
+<script defer src="privacy.js?v=27"></script>
 <nav class="site-nav" aria-label="Основная навигация">
   <a href="#" aria-current="page">Главная</a>
   <a href="#about">О себе</a>
-  <details class="cases-menu spring-menu"><summary>Кейсы</summary><ul class="nav-panel">
-    <li><a href="proxima-case.html?v=17">Proxima</a></li>
-    <li><a href="donstroy-case.html?v=17">Донстрой</a></li>
-    <li><a href="yandex-go-case.html?v=23">Яндекс Go</a></li>
-    <li><a href="gazprombank-case.html?v=17">Газпромбанк</a></li>
-    <li><a href="sibur-case.html?v=17">СИБУР</a></li>
-  </ul></details>
-  <details class="contacts-menu spring-menu"><summary>Контакты</summary><ul class="nav-panel">
-    <li><a href="https://t.me/Bragiy">Telegram</a></li>
-    <li><a href="assets/personal-cv.pdf" target="_blank" rel="noopener">Personal CV</a></li>
-    <li><a href="https://hh.ru/resume/839290b7ff0dfd009b0039ed1f32774e496836" target="_blank" rel="noopener">HH CV</a></li>
-    <li><a href="mailto:ibraged@gmail.com">ibraged@gmail.com</a></li>
-    <li><a href="https://www.behance.net/f64ec2e7">Behance</a></li>
-    <li><a href="assets/73c9842625126d110cbf.pdf" download="Valerii-Makarov-CV.pdf">Скачать резюме</a></li>
-  </ul></details>
+  <details class="cases-menu spring-menu"><summary>Кейсы</summary><ul class="nav-panel"><li><a href="proxima-case.html">Proxima</a></li><li><a href="yandex-go-case.html">Яндекс Go</a></li><li><a href="donstroy-case.html">Донстрой</a></li><li><a href="gazprombank-case.html">Газпромбанк Лизинг</a></li><li><a href="sibur-case.html">СИБУР</a></li></ul></details>
+  <details class="contacts-menu spring-menu"><summary>Контакты</summary><ul class="nav-panel"><li><a href="https://t.me/Bragiy">Telegram <svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li class="email"><a href="mailto:ibraged@gmail.com">ibraged@gmail.com</a><button type="button" aria-label="Скопировать почту"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M12 22H15C17.8284 22 19.2426 22 20.1213 21.1213C21 20.2426 21 18.8284 21 16V11C21 8.17157 21 6.75736 20.1213 5.87868C19.2426 5 17.8284 5 15 5H12C9.17157 5 7.75736 5 6.87868 5.87868C6 6.75736 6 8.17157 6 11V16C6 18.8284 6 20.2426 6.87868 21.1213C7.75736 22 9.17157 22 12 22Z"/><path d="M6 19C4.34315 19 3 17.6569 3 16V10C3 6.22876 3 4.34315 4.17157 3.17157C5.34315 2 7.22876 2 11 2H15C16.6569 2 18 3.34315 18 5"/></g></svg><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 13L9 17L19 7"/></svg></button></li><li><a href="https://www.behance.net/f64ec2e7">Behance <svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://dprofile.ru/brxge">Dprofile <svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="assets/personal-cv.pdf" download="Valeriy-Makarov-CV.pdf">Резюме PDF ↓</a></li><li><a href="https://hh.ru/resume/839290b7ff0dfd009b0039ed1f32774e496836">Резюме на HH <svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li></ul></details>
 <button class="theme-toggle" type="button" aria-label="Включить светлую тему"><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2m9.5-9.5h-2m-15 0h-2m16.22-6.72-1.42 1.42M6.7 17.3l-1.42 1.42m13.44 0-1.42-1.42M6.7 6.7 5.28 5.28"/></svg><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 15.3A8.8 8.8 0 0 1 8.7 3.4 8.8 8.8 0 1 0 20.6 15.3Z"/></svg></button>
 </nav>
 <main>
-<section class="intro"><h1>Валерий Макаров</h1><p>Графический дизайнер · Брендинг, упаковка и мерч</p></section>
-<section class="grid" id="work" aria-label="Избранные работы">
-<a class="card proxima" href="proxima-case.html?v=17"><span class="tag">Айдентика и брендбук</span><div class="art proxima-cover" aria-hidden="true"><img src="assets/0b870938a00ccaaad0eb.png" width="961" height="541" alt=""></div><div><h2>Proxima</h2><p class="caption">Ребрендинг гильдии</p></div></a>
-<a class="card don" href="donstroy-case.html?v=17"><span class="tag">Реализованный проект</span><div class="art don-cover" aria-hidden="true"><img src="assets/donstroy-keychain-cover.webp" width="1393" height="1129" alt=""></div><div><h2>Донстрой</h2><p class="caption">Велком-пак от идеи до реализации</p></div></a>
-<a class="card yandex" href="yandex-go-case.html?v=23"><span class="tag">Концепция по брифу</span><div class="art yandex-cover" aria-hidden="true"><img src="assets/70dcca5036c51aa0303c.png" width="700" height="700" alt=""></div><div><h2>Яндекс Go</h2><p class="caption">В ритме города</p></div></a>
-<a class="card bank" href="gazprombank-case.html?v=17"><span class="tag">Концепция по брифу</span><div class="art" aria-hidden="true"><div class="scene"><div class="box"><div class="face front"></div><div class="face back"></div><div class="face left"></div><div class="face right"></div><div class="face top"></div><div class="face bottom"></div></div></div></div><div><h2>Газпромбанк</h2><p class="caption">Новогодняя упаковка</p></div></a>
-<a class="card sibur" href="sibur-case.html?v=17"><span class="tag">Командный проект</span><div class="art sibur-cover" aria-hidden="true"><img src="assets/e21cd60fa0f526134165.webp" width="960" height="480" alt=""></div><div><h2>Рюкзак первоклассника</h2><p class="caption">Технические и производственные макеты</p></div></a>
-</section>
-<section class="about" id="about" aria-labelledby="about-title">
+<section class="intro"><h1>Валерий Макаров</h1><div class="lead"><p>Графический дизайнер, 5+ лет опыта.<br>Айдентика, digital и упаковка.</p><div class="actions"><a href="assets/personal-cv.pdf" target="_blank" rel="noopener">Резюме PDF <svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://t.me/Bragiy">Telegram <svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div></section>
+  <div class="line"><strong>Избранные проекты</strong><small>01 — 05</small></div><section id="work" class="grid"><a class="card proxima" href="proxima-case.html"><div class="art" aria-hidden="true"><img src="assets/48c80834e12735305ff4.webp" alt=""><img src="assets/62109e8003e7881f90a5.webp" alt=""></div><div class="legend"><div><h2>Proxima</h2><p>Ребрендинг · Айдентика и брендбук</p></div><span aria-hidden="true"><svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div></a>
+<a class="card yandex" href="yandex-go-case.html"><div class="art" aria-hidden="true"><img src="assets/go-01.webp" alt=""></div><div class="legend"><div><h2>Яндекс Go</h2><p>Одежда и аксессуары · Концепция</p></div><span aria-hidden="true"><svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div></a>
+<a class="card don" href="donstroy-case.html"><div class="art" aria-hidden="true"><img src="assets/donstroy-keychain-cover.webp" alt=""></div><div class="legend"><div><h2>Донстрой</h2><p>Велком-пак · Выпущен тираж</p></div><span aria-hidden="true"><svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div></a>
+<a class="card bank" href="gazprombank-case.html"><div class="art" aria-hidden="true"><div class="scene"><div class="box"><div class="face front"></div><div class="face back"></div><div class="face left"></div><div class="face right"></div><div class="face top"></div><div class="face bottom"></div></div></div></div><div class="legend"><div><h2>Газпромбанк Лизинг</h2><p>Новогодняя упаковка · Концепция</p></div><span aria-hidden="true"><svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div></a>
+<a class="card sibur" href="sibur-case.html"><div class="art" aria-hidden="true"><img src="assets/e21cd60fa0f526134165.webp" alt=""></div><div class="legend"><div><h2>СИБУР</h2><p>Школьный набор · Подготовка к производству</p></div><span aria-hidden="true"><svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div></a>
+</section><section class="about" id="about" aria-labelledby="about-title">
   <div class="about-card">
     <div>
       <h2 id="about-title">О себе</h2>
-      <p>Я Валерий Макаров, графический дизайнер. Изучал рекламу и связи с общественностью в РУДН. С дизайном на практике познакомился на текстильном производстве, где увидел, как макет превращается в готовую вещь.</p>
-      <p>В Admos я готовил макеты к производству, адаптировал графику под разные способы нанесения и участвовал в разработке концепций. Сейчас работаю над айдентикой, упаковкой и мерчем. Особенно люблю придумывать визуальную идею и развивать её на разных носителях.</p>
+      <p>Больше пяти лет работаю с графикой. Разрабатываю логотипы и фирменные стили, проектирую упаковку и готовлю макеты к производству.</p>
+      <p>Сейчас ищу проекты в брендинге и digital. Хочу работать над тем, как бренд выглядит на сайте, в соцсетях и в рекламе.</p><a class="mail" href="mailto:ibraged@gmail.com">ibraged@gmail.com <svg class="arrowicon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </div>
     <img src="assets/b87920b827a26191ccf5.webp" width="500" height="500" loading="lazy" alt="Портрет Валерия Макарова">
+    <div class="toolbox">
+      <button type="button" aria-expanded="false" aria-controls="design-tools">Софт
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="m5 8 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="design-tools" aria-hidden="true">
+        <ul>
+          <li title="ChatGPT"><span role="img" aria-label="ChatGPT" style="--symbol:url('assets/tool-openai-icon.svg?v=31')"></span></li><li title="Illustrator"><span role="img" aria-label="Illustrator" style="--symbol:url('assets/tool-adobe-illustrator.svg?v=31')"></span></li><li title="Figma"><span role="img" aria-label="Figma" style="--symbol:url('assets/tool-figma.svg?v=31')"></span></li>
+          <li title="Photoshop"><span role="img" aria-label="Photoshop" style="--symbol:url('assets/tool-adobe-photoshop.svg?v=31')"></span></li><li title="InDesign"><span role="img" aria-label="InDesign" style="--symbol:url('assets/tool-adobe-indesign.svg?v=31')"></span></li><li title="Higgsfield"><span role="img" aria-label="Higgsfield" style="--symbol:url('assets/tool-higgsfield-icon.svg?v=31')"></span></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
-</main>
+<span id="covers-ready" style="display:block;height:1px" aria-hidden="true"></span></main>
 <footer class="portfolio-end">
   <a aria-label="Dprofile" title="Dprofile" href="https://dprofile.ru/brxge" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="5" transform="rotate(45 12 12)"/><rect x="5.6" y="5.6" width="12.8" height="12.8" rx="4" fill="var(--surface)"/></svg></a>
   <a aria-label="Behance" title="Behance" href="https://www.behance.net/f64ec2e7" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M1 5h7q7 0 4 6 4 8-4 8H1zm3 2.5v3h4q3 0 0-3zm0 5.4v3.6h4q3.5 0 0-3.6zM15 5h7v2h-7zm8.5 9.5H16q.6 4 4.5 1.5h2.8c-1 5-10 4.6-10-2s11-8.2 10.2.5zm-7.5-2h4.8q-2.4-4.6-4.8 0"/></svg></a>
@@ -63,11 +64,10 @@
   <button hidden id="cookies-open" type="button">Настройки cookie</button>
 </footer>
 <section id="cookies-panel" hidden aria-label="Настройки cookie">
-  <strong>Аналитика и cookie</strong>
-  <p>С вашего разрешения Яндекс Метрика использует cookie для статистики посещений, а Вебвизор записывает действия на сайте, включая клики и прокрутку. Выбор можно изменить внизу страницы.</p>
+  <p>Разрешить cookie Яндекс Метрики и запись действий Вебвизором?</p>
   <button type="button" value="no">Отказаться</button>
   <button type="button" value="yes">Разрешить</button>
 </section>
 
-<script src="index.js?v=17" defer></script>
+<script src="index.js?v=30" defer></script>
 </html>

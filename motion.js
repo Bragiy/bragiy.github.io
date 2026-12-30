@@ -41,6 +41,7 @@ if ('IntersectionObserver' in window && document.querySelector('.case-page')) {
    }
  }, {rootMargin:'0px 0px -6% 0px'});
  for (const photo of photos) {
+   if(photo.closest('#go > .grid:first-of-type')) continue;
    photo.classList.add('waiting-photo');
    observer.observe(photo);
  }
@@ -69,8 +70,8 @@ document.addEventListener('DOMContentLoaded',()=>{
    for(const link of document.querySelectorAll('.portfolio-end :is(a, #cookies-open)')){
      const offset={x:0,y:0};
      const move=()=>{link.style.translate=offset.x+'px '+offset.y+'px'};
-     const x=gsap.quickTo(offset,'x',{duration:.54,ease:'power3.out',onUpdate:move});
-     const y=gsap.quickTo(offset,'y',{duration:.54,ease:'power3.out',onUpdate:move});
+     const x=gsap.quickTo(offset,'x',{duration:.44,ease:'power3.out',onUpdate:move});
+     const y=gsap.quickTo(offset,'y',{duration:.44,ease:'power3.out',onUpdate:move});
      link.addEventListener('pointermove',e=>{
        const rect=link.getBoundingClientRect();
        x((e.clientX-rect.left-rect.width/2)*.24);
@@ -115,7 +116,7 @@ document.addEventListener('DOMContentLoaded',()=>{
        p.style.setProperty('--spot',state.alpha<.01?'-200px':(state.x-r.left-shift)+'px');
      }
    };
-   const reset=()=>gsap.to(state,{alpha:0,duration:.54,overwrite:true,onUpdate:draw});
+   const reset=()=>gsap.to(state,{alpha:0,duration:.44,overwrite:true,onUpdate:draw});
    nav.addEventListener('pointermove',e=>{
      const r=pills[0].getBoundingClientRect();
      if(e.clientY>r.bottom || e.pointerType==='touch'){reset();return}
@@ -176,18 +177,3 @@ window.revealTheme=(button,apply)=>{
    }
  });
 };
-
-// Share only the selected cover between the homepage and its case.
-function linkCover(event,url){
- if(!event.viewTransition || !url || matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- const path=new URL(url).pathname.split('/').pop();
- const onHome=document.querySelector('#work');
- const cover=onHome
-   ? [...onHome.querySelectorAll('.card')].find(card=>new URL(card.href).pathname.split('/').pop()===path)?.querySelector('.art')
-   : (!path || path==='index.html') && document.querySelector('main > .zoom-trigger img, main > img');
- if(!cover)return;
- cover.classList.add('transition-cover');
- event.viewTransition.finished.finally(()=>cover.classList.remove('transition-cover'));
-}
-addEventListener('pageswap',e=>linkCover(e,e.activation?.entry?.url));
-addEventListener('pagereveal',e=>linkCover(e,window.navigation?.activation?.from?.url));

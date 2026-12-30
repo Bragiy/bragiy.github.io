@@ -19,8 +19,20 @@ for (const image of document.querySelectorAll('main img')) {
   });
 }
 
+function dismiss(event) {
+  event.preventDefault();
+  if (viewer.classList.contains('leaving')) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return viewer.close();
+  viewer.classList.add('leaving');
+  setTimeout(() => {
+    viewer.close();
+    viewer.classList.remove('leaving');
+  }, 210);
+}
+viewer.addEventListener('cancel', dismiss);
+viewer.querySelector('form').addEventListener('submit', dismiss);
 viewer.addEventListener('click', event => {
-  if (event.target === viewer) viewer.close();
+  if (event.target === viewer) dismiss(event);
 });
 
 const themeButton = document.querySelector('.theme-toggle');

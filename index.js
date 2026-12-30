@@ -97,3 +97,23 @@ document.addEventListener('click', event => {
     enabled.addEventListener('change',reset);
   }
 })();
+
+;(() => {
+  const box = document.querySelector('.toolbox');
+  const button = box.querySelector('button');
+  const list = box.querySelector('#design-tools');
+  let pinned = false;
+  function show(open) {
+    button.setAttribute('aria-expanded', String(open));
+    list.setAttribute('aria-hidden', String(!open));
+  }
+  function close() { pinned = false; show(false); }
+  button.addEventListener('pointerenter', e => {
+    if (e.pointerType === 'mouse') show(true);
+  });
+  box.addEventListener('pointerleave', () => { if (!pinned) show(false); });
+  button.addEventListener('click', () => { pinned = !pinned; show(pinned); });
+  document.addEventListener('pointerdown', e => { if (!box.contains(e.target)) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  box.addEventListener('focusout', close);
+})();

@@ -243,3 +243,26 @@ a:focus-visible,.site-nav :focus-visible{outline-color:var(--ink)}
     z-index:1;
   }
 }
+
+#about .about-card{row-gap:22px}
+.toolbox{grid-column:1/-1;display:flex;align-items:center;width:fit-content;max-width:100%;min-width:0;gap:0;--icon:42px;--space:12px}
+.toolbox button{display:flex;align-items:center;gap:7px;flex:none;box-sizing:border-box;height:var(--icon);padding:0 15px;border:1px solid var(--rule);border-radius:24px;background:color-mix(in srgb,currentColor 5%,transparent);color:inherit;font:inherit;font-size:13px;cursor:pointer;transition:background .22s}
+.toolbox button[aria-expanded=true]{background:color-mix(in srgb,currentColor 10%,transparent)}
+.toolbox button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.toolbox svg{width:15px;transform:rotate(-90deg);transition:transform .32s ease}
+.toolbox [aria-expanded=true] svg{transform:rotate(90deg)}
+#design-tools{min-width:0;overflow:hidden;clip-path:inset(0 100% 0 0);visibility:hidden;transition:clip-path .32s ease,visibility 0s .32s}
+#design-tools[aria-hidden=false]{visibility:visible;clip-path:inset(0);transition:clip-path .5s cubic-bezier(.22,1,.36,1)}
+#design-tools ul{list-style:none;padding:0 0 0 var(--space);margin:0;display:flex;align-items:center;gap:var(--space);height:var(--icon);transform:translateX(-32px);opacity:0;transition:transform .38s ease,opacity .22s}
+#design-tools[aria-hidden=false] ul{opacity:1;transform:none;transition:transform .48s cubic-bezier(.22,1,.36,1),opacity .24s}
+#design-tools li{flex:none}
+#design-tools span{display:block;width:var(--icon);height:var(--icon);background:currentColor;mask:var(--symbol) center/contain no-repeat}
+@media(max-width:540px){
+ .toolbox{--space:5px;--icon:clamp(32px,calc(15vw - 26px),42px)}
+ .toolbox button{padding:0 10px;gap:3px;font-size:12px}
+}
+@media(max-width:380px){
+ .toolbox{--icon:40px;--space:10px}
+ #design-tools ul{display:grid;grid-template-columns:repeat(3,var(--icon));height:auto}
+}
+@media(prefers-reduced-motion:reduce){.toolbox button,.toolbox svg,#design-tools,#design-tools ul,#design-tools li{transition:none!important}}

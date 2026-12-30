@@ -64,8 +64,8 @@
      for(const g of glyphs){
        const distance=(g.pos-focus.x)/.13;
        const gain=heading||over?Math.exp(-distance*distance):0;
-       g.w.target=idle+(820-idle)*gain;
-       const p=Math.max(0,Math.min(1,(g.w.x-idle)/(820-idle)));
+       g.w.target=idle+(680-idle)*gain;
+       const p=Math.max(0,Math.min(1,(g.w.x-idle)/(680-idle)));
        g.ink.style.fontWeight=g.w.x.toFixed(1);
        if(heading)g.ink.style.opacity=(.54+.46*p).toFixed(3);
        if(Math.abs(g.w.x-idle)>.1 || Math.abs(g.w.v)>1)active=true;
