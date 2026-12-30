@@ -152,3 +152,5 @@ body:has(#cookies-panel:not([hidden])){padding-bottom:155px}
  html body .site-nav.site-nav{gap:3px;padding-inline:0;width:100%}
  html body .site-nav.site-nav>a,html body .site-nav.site-nav summary{padding-inline:4px}
 }
+.contacts-menu .email > a{padding-right:2px}
+.contacts-menu .download-icon{width:1.16em;height:1.16em;vertical-align:-.18em}
