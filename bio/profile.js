@@ -23,15 +23,34 @@ Object.entries(links).forEach(([name,url])=>{
  else link.onclick=()=>{ $('output').textContent=name+' · ссылка пока не добавлена';setTimeout(()=>$('output').textContent='',2400) }
  $('nav').append(link)
 })
+// Count one entry per page load. Refreshes only read the shared total.
+const counterKey='bragiy_bio_7d166bc5e'
+let entered=false
 async function countView(){
+ if(entered)return
+ entered=true
  const footer=$('#views')
- try{
-  const views=Number(localStorage.getItem('bio.views'))+1
-  localStorage.setItem('bio.views',views)
-  $('#views span').textContent=views.toLocaleString('ru')
-  footer.setAttribute('aria-label','Просмотры в этом браузере: '+views)
- }catch{footer.dataset.tip='Счётчик недоступен'}
+ const total=$('#views span')
+ async function update(action){
+  try{
+   const response=await fetch('https://countapi.mileshilliard.com/api/v1/'+action+'/'+counterKey,{
+    cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(10000)
+   })
+   if(!response.ok)throw Error('Counter unavailable')
+   const data=await response.json()
+   const views=Number(data.value)
+   if(data.key!==counterKey||data.value==null||!Number.isSafeInteger(views)||views<0)throw Error('Invalid total')
+   total.textContent=views.toLocaleString('ru')
+   footer.dataset.tip='Просмотры'
+   footer.setAttribute('aria-label','Просмотры: '+total.textContent)
+  }catch{
+   if(total.textContent==='—')footer.dataset.tip='Счётчик недоступен'
+  }
+ }
+ await update('hit')
+ setInterval(()=>{if(!document.hidden)update('get')},60000)
 }
+
 const video=$('video')
 const slider=$('input'), mute=$('aside button')
 const bars=[5,9,13,7,17,22,12,8,15,7,5,11,19,14,24,16,10,7,13,21,15,6,9,14,8,18,12,7,11,6].map((height,i)=>{
