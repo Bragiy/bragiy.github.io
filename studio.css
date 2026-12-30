@@ -154,3 +154,6 @@ body:has(#cookies-panel:not([hidden])){padding-bottom:155px}
 }
 .contacts-menu .email > a{padding-right:2px}
 .contacts-menu .download-icon{width:1.16em;height:1.16em;vertical-align:-.18em}
+
+/* Keep the sticky navigation margin inside the page background. */
+body{display:flow-root}
