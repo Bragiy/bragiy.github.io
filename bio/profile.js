@@ -1,4 +1,4 @@
-const links = {Twitch:'https://www.twitch.tv/bragiyy', Telegram:'https://t.me/Bragiy', Discord:'https://discord.gg/sVAVJSUNbv', Steam:'https://steamcommunity.com/id/BRAGIY/', Instagram:'https://www.instagram.com/brxgiy/', Threads:'https://www.threads.com/@brxgiy', Портфолио:'https://bragiy.ru/'}
+const links = {Twitch:'https://www.twitch.tv/bragiyy', Telegram:'https://t.me/Bragiy', Discord:'https://discord.gg/sVAVJSUNbv', Steam:'https://steamcommunity.com/id/BRAGIY/', Instagram:'https://www.instagram.com/brxgiy/', TikTok:'https://www.tiktok.com/@bragiyy', Threads:'https://www.threads.com/@brxgiy', Портфолио:'https://bragiy.ru/'}
 const $ = s=>document.querySelector(s)
 const label=$('.bio-label')
 if(location.hash==='#under-name'){
