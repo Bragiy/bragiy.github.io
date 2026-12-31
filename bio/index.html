@@ -30,7 +30,7 @@ footer{display:flex;align-items:center;gap:6px;color:#ebdfe4;font-size:13px}
 nav,footer{display:flex;justify-content:space-between;width:100%;margin:0 auto;max-width:358px}
 nav a,footer button,#views{position:relative;height:44px}
 nav{--size:clamp(25px,7.8vw,32px);height:calc(var(--size) * .8);align-items:center}
-nav a{width:12.5%;border-radius:10px}
+nav a{width:calc(100% / 7);border-radius:10px}
 nav .icon{width:var(--size);height:var(--size);filter:drop-shadow(0 1px 1px #000) drop-shadow(0 0 3px #ffffff33);transition:.22s}
 nav a:hover .icon,nav a:focus-visible .icon,footer button:hover svg,aside button:hover{transform:translateY(-2px) scale(1.09);filter:drop-shadow(0 0 6px #fffa)}
 footer{height:18px;font-weight:600;font-variant-numeric:tabular-nums;color:#f4f4f4}
@@ -123,7 +123,7 @@ article>.bio-label:before{content:"";width:12px;height:12px;clip-path:polygon(50
 </symbol>
 <symbol id="brand-discord" viewBox="0 0 32 32"><path fill="url(#silver)" fill-rule="evenodd" d="M6 6L12 4L13 7Q16 6 19 7L20 4L26 6Q31 14 31 24L23 28L20 24L23 22Q16 25 9 22L12 24L9 28L1 24Q1 14 6 6ZM8 16a3 3.5 0 1 0 6 0a3 3.5 0 1 0-6 0M18 16a3 3.5 0 1 0 6 0a3 3.5 0 1 0-6 0"/><path fill="none" stroke="currentColor" stroke-width=".95" d="M2 10L4 4L11 2M21 2L28 4L30 10"/></symbol>
 <symbol id="brand-instagram" viewBox="0 0 32 32"><path fill="url(#silver)" fill-rule="evenodd" d="M10 3H23L29 3V22Q29 29 22 29H3V10Q3 3 10 3ZM11 7Q7 7 7 11V25H21Q25 25 25 21V7ZM9 16A7 7 0 1 0 23 16A7 7 0 1 0 9 16M12.5 16A3.5 3.5 0 1 0 19.5 16A3.5 3.5 0 1 0 12.5 16M21 9.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0"/><path fill="none" stroke="currentColor" stroke-width=".95" d="M20 1H31V10M1 22V31H11"/></symbol>
-<symbol id="brand-steam" viewBox="0 0 32 32"><path fill="url(#silver)" fill-rule="evenodd" d="M1 14L10 18L14 13Q14 3 23 3A8 8 0 0 1 23 19L16 23A6 6 0 0 1 5 26L2 25V21L10 25Q15 25 12 21L1 17ZM18 11A5 5 0 1 0 28 11A5 5 0 1 0 18 11M20 11A3 3 0 1 0 26 11A3 3 0 1 0 20 11"/><path fill="none" stroke="currentColor" stroke-width=".95" d="M12 9Q14 1 23 1M7 30Q15 33 18 25L24 21"/></symbol>
+
 <symbol id="brand-telegram" viewBox="0 0 32 32"><path fill="url(#silver)" fill-rule="evenodd" d="M1 14L31 3L25 29L15 22L10 27L9 18ZM10 18L13 23L14 19L25 9Z"/><path fill="none" stroke="currentColor" stroke-width=".95" d="M3 12L17 6M22 29L26 31L29 19"/></symbol>
 <symbol id="brand-twitch" viewBox="0 0 32 32"><path fill="url(#silver)" fill-rule="evenodd" d="M3 4H29V20L22 26H16L9 31V26H3ZM8 8V21H13V24L17 21H21L25 17V8ZM13 10H16V17H13ZM19 10H22V17H19Z"/><path fill="none" stroke="currentColor" stroke-width=".95" d="M1 1L4 2H27L31 1V8M1 22V28H6"/></symbol>
 <symbol id="eye"
@@ -230,7 +230,7 @@ M316 -9L325 -4H359L363 -8L367 -4H406L410 -7L414 -4H494L499 -8L503 -4H531Q553 -4 
  })
 }
 </script>
-<script src="profile.js?v=tiktok1"></script>
+<script src="profile.js?v=tiktok2"></script>
 </html>
 
 
