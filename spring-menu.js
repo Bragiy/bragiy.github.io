@@ -1,6 +1,9 @@
 for(const menu of document.querySelectorAll('.spring-menu')){
  const trigger=menu.querySelector('summary');
  let hoverOpened=false;
+ menu.addEventListener('focusout',e=>{
+   if(e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open=false;
+ });
  menu.addEventListener('pointerenter',e=>{
    hoverOpened=e.pointerType==='mouse' && !menu.open;
  });

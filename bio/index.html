@@ -13,7 +13,7 @@ canvas,video,.veil{position:fixed;inset:0;width:100%;height:100%;object-fit:cove
 .portrait,article:before{border-radius:inherit;position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:50% 42%}
 article:before{content:'';z-index:-1;background:linear-gradient(180deg,#10071415 35%,#130b1626 55%,#09090ae0 77%,#060607fc 100%)}
 button,a{color:inherit;cursor:pointer;background:none;border:0;padding:0;display:grid;place-items:center;touch-action:manipulation}
-button:focus-visible,a:focus-visible{outline:2px solid #ff8890;outline-offset:3px}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #ff8890;outline-offset:3px}
 #enter{position:fixed;inset:0;width:100%;background:#07050b66;backdrop-filter:blur(3px);z-index:2;transition:.65s}
 #enter svg{width:min(82vw,460px);height:auto;overflow:visible;filter:drop-shadow(0 2px 4px #000) drop-shadow(0 0 9px #ffffff42);animation:breathe 3s ease-in-out infinite;transition:transform .25s}
 #enter:is(:hover,:focus-visible) svg{transform:scale(1.035)}
